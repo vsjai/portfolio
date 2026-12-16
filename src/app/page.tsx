@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import profileImg from "../../public/profile.jpg";
 
 export const metadata: Metadata = {
   title: "Vaibhav Jaigade — Flutter Developer (Android & iOS)",
@@ -394,7 +395,7 @@ export default function Home() {
               />
               <div className="relative h-48 w-40 overflow-hidden rounded-2xl border border-white/10 bg-zinc-900 shadow-2xl ring-1 ring-emerald-500/20 sm:h-64 sm:w-52 lg:h-80 lg:w-64">
                 <Image
-                  src="/profile.jpg"
+                  src={profileImg}
                   alt="Vaibhav Jaigade"
                   fill
                   priority
